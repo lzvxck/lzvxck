@@ -15,8 +15,8 @@ Engineer working in AI systems, backend infrastructure, and applied research
 
 ## Working on
 
-**[seri-agent](https://github.com/lzvxck/seri-agent)** `TypeScript`
-Cross-platform coding-agent CLI, shipped as a single dependency-free binary on Bun — no runtime to install. Code-first today, architected to grow into general-purpose assistant work.
+**[seri-desk](https://github.com/Seriora-Research/seri-desk)** `TypeScript`
+Local-first desktop AI agent built with Tauri (Rust) and React (TypeScript)
 
 ---
 
