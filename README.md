@@ -15,7 +15,7 @@ Engineer working in AI systems, backend infrastructure, and applied research
 
 ## Working on
 
-**[seri-desk](https://github.com/Seriora-Research/seri-desk)** `TypeScript`
+**[seri-desk](https://github.com/Seriora-Research/seri-desk)** `Rust · TypeScript`
 Local-first desktop AI agent built with Tauri (Rust) and React (TypeScript)
 
 ---
